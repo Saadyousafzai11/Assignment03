@@ -1,0 +1,106 @@
+/* Element Selector */
+p{
+color:green;
+}
+
+/* Class Selector */
+.text{
+font-size:20px;
+}
+
+/* ID Selector */
+#special{
+color:purple;
+}
+
+/* Universal Selector */
+*{
+font-family:Arial;
+}
+/* Attribute selector */
+input[type]{
+border:2px solid black;
+}
+
+/* Exact value */
+input[type="text"]{
+background-color:lightyellow;
+}
+
+/* Contains value */
+a[href*="google"]{
+color:red;
+}
+
+/* Starts with */
+a[href^="https"]{
+font-weight:bold;
+}
+
+/* Ends with */
+img[src$=".png"]{
+border-radius:10px;
+}
+/* Descendant */
+div p{
+color:blue;
+}
+
+/* Child */
+div > h3{
+color:red;
+}
+
+/* Adjacent sibling */
+h2 + p{
+background:lightgray;
+}
+
+/* General sibling */
+h2 ~ span{
+color:green;
+}
+a:link{
+color:blue;
+}
+
+a:hover{
+color:red;
+}
+
+a:visited{
+color:purple;
+}
+
+a:active{
+color:orange;
+}
+
+/* Structural */
+li:first-child{
+color:green;
+}
+
+li:last-child{
+color:red;
+}
+
+li:nth-child(2){
+color:blue;
+}
+p::first-letter{
+font-size:30px;
+color:red;
+}
+
+p::first-line{
+font-weight:bold;
+}
+
+h1::before{
+content:"⭐ ";
+}
+
+h1::after{
+content:" ⭐";
+}

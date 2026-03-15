@@ -1,0 +1,76 @@
+.img1{
+width:200px;
+border-radius:10px;
+border:3px solid black;
+}
+
+.img2{
+width:200px;
+border-radius:50%;
+filter:grayscale(100%);
+}
+
+img:hover{
+transform:scale(1.1);
+transition:0.3s;
+}
+.card{
+border:1px solid black;
+padding:20px;
+margin:20px;
+box-shadow:3px 3px 10px gray;
+}
+.box{
+width:100px;
+height:100px;
+background:red;
+transition:0.5s;
+}
+
+.box:hover{
+transform:rotate(45deg) scale(1.2);
+}
+.button{
+background:blue;
+color:white;
+padding:10px 20px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.button:hover{
+background:darkblue;
+}
+/* Form Styling */
+
+form{
+width:300px;
+margin:20px;
+}
+
+input, select{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+input:focus{
+border-color:blue;
+outline:none;
+}
+
+button{
+padding:10px;
+background:#007BFF;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0056b3;
+}
